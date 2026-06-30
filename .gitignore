@@ -1,0 +1,12 @@
+inventory/group_vars/*
+inventory/aws.ini
+
+**/docker-compose.yml
+**/Dockerfile
+
+**/*.j2
+
+**/*.pem
+**/*.der
+
+.env
